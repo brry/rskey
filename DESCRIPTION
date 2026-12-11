@@ -1,7 +1,7 @@
 Package: rskey
 Title: Create Custom 'RStudio' Keyboard Shortcuts
-Version: 0.4.33
-Date: 2026-11-30
+Version: 0.4.34
+Date: 2026-12-11
 Authors@R: person("Berry", "Boessenkool", email = "berry-b@gmx.de", role = c("aut", "cre"))
 Description: Create custom keyboard shortcuts to examine code selected in the 'RStudio' editor.
              F3 can for example yield 'str(selection)' and F7 open the source

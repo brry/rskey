@@ -11,5 +11,6 @@ score <- function()
           "\nSee   https://github.com/openHPI/codeoceanR#setup-once")
   return()
   }
+ rstudioapi::executeCommand("activateConsole") # Focus to Console
  codeoceanR::rt_score()
 }
